@@ -2,6 +2,20 @@
 
 这里可以让你寻找到使用或者是学习 CSS 的灵感，以分类的形式，展示不同 CSS 属性或者不同的课题使用 CSS 来解决的各种方法。
 
+---
+
+> [WorkAider AI API 中转站](https://sass.huamiangan.ai/)｜首充即送 5 元额度
+> 
+> 模型绝不掺水，倍率明明白白。
+> 
+> 国内直连，无需翻墙。一个 API 入口，轻松调用 GPT、Claude、Gemini、Grok 四大主流模型系列。
+> 
+> - GPT 计费倍率低至 0.06×
+> - Claude 缓存命中率高达 99.9%
+>   
+> 🎁 [首次充值]((https://sass.huamiangan.ai/))，额外赠送 5 元额度！
+> 💬 中转交流QQ 群　1136186286
+
 ## 在线预览
 
 [Online Pages](https://csscoco.com/inspiration/#/./init)
